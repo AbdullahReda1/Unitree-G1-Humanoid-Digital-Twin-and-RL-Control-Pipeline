@@ -1,5 +1,5 @@
 devel/
-logs/
+log/
 build/
 bin/
 lib/
@@ -52,10 +52,4 @@ CATKIN_IGNORE
 
 # Ignore Visual Studio Code settings folder
 .vscode
-g1_py_ws/log
 g1_py_ws/install
-g1_py_ws/src/g1_description/rviz
-g1_py_ws/src/g1_description/urdf
-g1_py_ws/src/g1_description/meshes
-g1_py_ws/g1_rl/assets
-g1_py_ws/g1_rl/models
