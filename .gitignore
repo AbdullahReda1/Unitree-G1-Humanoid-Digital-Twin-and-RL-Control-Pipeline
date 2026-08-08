@@ -53,3 +53,4 @@ CATKIN_IGNORE
 
 # Ignore Visual Studio Code settings folder
 .vscode
+Roadmap.md
