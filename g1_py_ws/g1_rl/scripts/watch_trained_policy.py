@@ -11,7 +11,7 @@ MODEL_PATH = os.path.join(os.path.dirname(__file__), "..", "models", "g1_stand_v
 env = G1StandEnv(urdf_path=urdf_path, render=True)  # GUI on, so you can watch it
 model = PPO.load(MODEL_PATH, device="cpu")
 
-N_EPISODES = 100
+N_EPISODES = 10
 results = []
 
 for _ in range(N_EPISODES):
