@@ -1,6 +1,7 @@
 devel/
 log/
 build/
+install/
 bin/
 lib/
 msg_gen/
@@ -52,4 +53,3 @@ CATKIN_IGNORE
 
 # Ignore Visual Studio Code settings folder
 .vscode
-g1_py_ws/install
