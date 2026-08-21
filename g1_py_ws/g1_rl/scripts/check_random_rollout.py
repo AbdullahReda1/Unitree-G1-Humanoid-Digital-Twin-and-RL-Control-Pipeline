@@ -1,7 +1,5 @@
-import sys, os
+import os
 
-# Add the parent directory to the Python path so that we can import modules from there
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
 from envs.g1_stand_env import G1StandEnv
 

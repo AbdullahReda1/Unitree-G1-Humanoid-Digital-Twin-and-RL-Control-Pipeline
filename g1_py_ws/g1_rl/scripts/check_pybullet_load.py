@@ -1,10 +1,8 @@
-import sys, os
+import os
 import pybullet as p
 import pybullet_data
 import time
 
-
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
 ASSETS_DIR = os.path.join(os.path.dirname(__file__), "..", "assets")
 urdf_path = os.path.join(ASSETS_DIR, "g1_23dof_rev_1_0.urdf")

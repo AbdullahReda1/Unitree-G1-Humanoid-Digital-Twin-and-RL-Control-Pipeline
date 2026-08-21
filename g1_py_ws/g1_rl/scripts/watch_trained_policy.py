@@ -1,5 +1,4 @@
-import sys, os
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
+import os
 
 from envs.g1_stand_env import G1StandEnv
 from stable_baselines3 import PPO
