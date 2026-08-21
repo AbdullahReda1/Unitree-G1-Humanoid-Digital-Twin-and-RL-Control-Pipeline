@@ -1,5 +1,5 @@
-import os
-
+import sys, os
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 
 from envs.g1_stand_env import G1StandEnv
 
